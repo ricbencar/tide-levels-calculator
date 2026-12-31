@@ -70,7 +70,7 @@ In constant depth without rotation or drag, the free long-wave speed is $\sqrt{g
 
 The nonlinear transport term $\nabla\cdot(\eta\mathbf v)$, advective acceleration and nonlinear bed stress transfer variance to other frequencies. The identity
 
-$$\cos a\cos b=\tfrac12\{\cos(a+b)+\cos(a-b)\}$$
+$$\cos a\cos b=\tfrac12\lbrace \cos(a+b)+\cos(a-b)\rbrace$$
 
 explains both overtides, such as `M4` at twice the `M2` frequency, and compound tides, such as `MS4` at the sum of `M2` and `S2`. Their relative phases can shorten the rise and lengthen the fall or produce shoulders and secondary extrema. A water-level maximum need not coincide with slack current. The relation between elevation and velocity depends on the mixture of progressive and standing motion, as discussed by the International Hydrographic Organization(2005) and Parker(2007). This organisation is abbreviated IHO below.
 
@@ -100,7 +100,7 @@ Take a channel of length $L_b$ closed at $x=0$ and forced at $x=L_b$ with comple
 
 $$\hat\eta(x)=\hat\eta_b\frac{\cos(kx)}{\cos(kL_b)}.$$
 
-The first resonant limit occurs near $kL_b=\pi/2$, or a free period $4L_b/c$. With $g_0=9.81$ m s$^{-2}$, a depth of 4,000 m gives $c\simeq198.1$ m s$^{-1}$ and a depth of 40 m gives $c\simeq19.81$ m s$^{-1}$. In the second idealisation the `M2` quarter wavelength is approximately 221 km. Friction, variable depth and radiation through the mouth limit amplification and shift the phase. This scale calculation illustrates how similar incident tides can generate different harbour responses. It provides no fitted resonance length for Cascais. See chapter 6 of Gerkema(2019) and chapters 5–6 of Pugh and Woodworth(2014).
+The first resonant limit occurs near $kL_b=\pi/2$, or a free period $4L_b/c$. With $g_0=9.81\thinspace{}\mathrm{m}\thinspace{}\mathrm{s}^{-2}$, a depth of 4,000 m gives $c\simeq198.1\thinspace{}\mathrm{m}\thinspace{}\mathrm{s}^{-1}$ and a depth of 40 m gives $c\simeq19.81\thinspace{}\mathrm{m}\thinspace{}\mathrm{s}^{-1}$. In the second idealisation the `M2` quarter wavelength is approximately 221 km. Friction, variable depth and radiation through the mouth limit amplification and shift the phase. This scale calculation illustrates how similar incident tides can generate different harbour responses. It provides no fitted resonance length for Cascais. See chapter 6 of Gerkema(2019) and chapters 5–6 of Pugh and Woodworth(2014).
 
 With uniform rotation and depth, the free plane-wave branch of the linear system has dispersion relation
 
@@ -120,13 +120,11 @@ Write the total water depth as $D+\eta$. The size of nonlinear mass transport re
 
 For an instructive two-term reduction let $\theta$ be the local `M2` phase, take $A>0$, and retain a weak `M4` of amplitude $B$. Assuming an exactly doubled astronomical argument, define $\alpha=2g_{M2}-g_{M4}$ and express all angles inside the equations in radians. Then
 
-$$\eta=A\cos\theta+B\cos(2\theta+\alpha),\qquad
-\frac{d\eta}{d\theta}=-A\sin\theta-2B\sin(2\theta+\alpha).$$
+$$\eta=A\cos\theta+B\cos(2\theta+\alpha),\qquad \frac{d\eta}{d\theta}=-A\sin\theta-2B\sin(2\theta+\alpha).$$
 
 Expanding the derivative near $\theta=0$ and $\pi$ gives the angular shifts of the high and low from a pure `M2` turn,
 
-$$\delta\theta_H\simeq-2(B/A)\sin\alpha,\qquad
-\delta\theta_L\simeq+2(B/A)\sin\alpha.$$
+$$\delta\theta_H\simeq-2(B/A)\sin\alpha,\qquad \delta\theta_L\simeq+2(B/A)\sin\alpha.$$
 
 The high-to-low duration changes by approximately $4(B/A)\sin\alpha/\omega_{M2}$, with the opposite change in the low-to-high duration. The two elevations at the turns both acquire the first-order increment $B\cos\alpha$. Consequently the midpoint of the two extrema can move even while the period mean of the two cosines remains zero. This supplies a concrete mechanism for a difference between mean tide level and the harmonic intercept.
 
@@ -168,7 +166,7 @@ $$e^{\mathrm i\Theta_M}\left(A_M+A_Se^{\mathrm i(\Theta_S-\Theta_M)}\right).$$
 
 The quantity in parentheses has both a modulus and an argument. Thus interference modulates **timing as well as range**. For $\Delta=\Theta_S-\Theta_M$ the phase added to the lunar carrier is
 
-$$\chi=\operatorname{atan2}\left(A_S\sin\Delta,A_M+A_S\cos\Delta\right).$$
+$$\chi=\mathrm{atan2}\left(A_S\sin\Delta,A_M+A_S\cos\Delta\right).$$
 
 The instantaneous phase rate is $\omega_M+d\chi/dt$. A change of envelope amplitude contributes separately to the condition for an extremum. It follows that even the two-line tide need not have highs exactly one lunar semidiurnal period apart. In the equal-amplitude limit the envelope can pass through zero, where its phase ceases to be defined. A fitted phase becomes particularly sensitive to noise as the carrier amplitude decreases.
 
@@ -194,8 +192,7 @@ In a linear frequency-domain description, write a complex elevation $\hat\eta_j$
 
 Suppose a primary line has satellites with complex forcing ratios $r_ke^{\mathrm i\beta_k}$ and small angular-frequency offsets $\delta\omega_k$. If the nearby lines share approximately the same response, their sum factors into a carrier and a slowly varying complex quantity,
 
-$$Q(t)=1+\sum_k r_ke^{\mathrm i(\delta\omega_k t+\beta_k)}
-       =f(t)e^{\mathrm i u(t)}.$$
+$$Q(t)=1+\sum_k r_ke^{\mathrm i(\delta\omega_k t+\beta_k)} =f(t)e^{\mathrm i u(t)}.$$
 
 Thus $f=|Q|$ and $u=\arg Q$. A correction to amplitude and phase is an economical representation of a group of close frequencies. The regression of the lunar nodes produces important sideband spacings near one cycle in 18.61 years. The motion of lunar perigee supplies further long modulations. Haigh, Eliot and Pattiaratchi(2011) show that the modulation of high tidal levels depends on the local mix of constituents. A 19-year analysis is useful for sampling the nodal cycle, although the other arguments do not simultaneously return to their initial phases.
 
@@ -220,13 +217,13 @@ The Intergovernmental Oceanographic Commission(1985, 1994, 2002), hereafter IOC,
 
 A useful decomposition of a measured height is
 
-$$y(t)=Z_0+\eta_{\mathrm{astro}}(t)+b(t-t_*)+\eta_{\mathrm{met}}(t) +\eta_{\mathrm{river}}(t)+\eta_{\mathrm{wave}}(t)+\epsilon(t).$$
+$$y(t)=Z_0+\eta_{\mathrm{astro}}(t)+b(t-t_{\ast})+\eta_{\mathrm{met}}(t) +\eta_{\mathrm{river}}(t)+\eta_{\mathrm{wave}}(t)+\epsilon(t).$$
 
-This bookkeeping model allows interactions and covariance. Pressure and wind may excite basin oscillations or amplify water levels during high tide. The equilibrium inverse-barometer approximation $\Delta\eta\approx-\Delta p/(\rho g_0)$ gives about 1 cm of rise per 1 hPa decrease for seawater of density $1025\,\mathrm{kg\,m^{-3}}$. It neglects wind stress, coastal geometry and adjustment time. Vieira, Antunes and Taborda(2012) examine meteorological residuals at Cascais. Antunes, Luís and Matias(2010) document a short-period atmospheric disturbance in southern Portugal. These terms are outside the prediction routines. A fitted annual harmonic may nevertheless contain seasonal meteorological energy.
+This bookkeeping model allows interactions and covariance. Pressure and wind may excite basin oscillations or amplify water levels during high tide. The equilibrium inverse-barometer approximation $\Delta\eta\approx-\Delta p/(\rho g_0)$ gives about 1 cm of rise per 1 hPa decrease for seawater of density $1025\thinspace{}\mathrm{kg\thinspace{}m^{-3}}$. It neglects wind stress, coastal geometry and adjustment time. Vieira, Antunes and Taborda(2012) examine meteorological residuals at Cascais. Antunes, Luís and Matias(2010) document a short-period atmospheric disturbance in southern Portugal. These terms are outside the prediction routines. A fitted annual harmonic may nevertheless contain seasonal meteorological energy.
 
 For analysis, inspect impossible values, flat runs, spikes, jumps, duplicate timestamps, irregular intervals, changes of time basis and gaps. Preserve the observed times. Zero filling introduces artificial steps and frequency leakage. A detrended series with times $t_i$, levels $y_i$ and arithmetic means $\bar t,\bar y$ is formed in the Portuguese preprocessing workflow by
 
-$$\hat b=\frac{\sum_i(t_i-\bar t)(y_i-\bar y)}{\sum_i(t_i-\bar t)^2},\qquad y_i^*=y_i-\hat b(t_i-\bar t).$$
+$$\hat b=\frac{\sum_i(t_i-\bar t)(y_i-\bar y)}{\sum_i(t_i-\bar t)^2},\qquad y_i^{\ast}=y_i-\hat b(t_i-\bar t).$$
 
 This subtraction preserves the unweighted sample mean. The Cascais workflow then shifts the detrended series to a mean of 2.3000 m above ZH (Section 10.5). A sample mean can differ from a time-weighted mean when the record has gaps. The slope can absorb part of an unresolved long period. Document the original record and interval before interpreting a trend. For harmonic fitting, use a headerless series of UTC Unix seconds and heights in metres. In the Portuguese analysis, each `*.detrended.txt` series was matched to its station metadata and constituent definitions. The station catalogue specifies the mean level and reference plane. Reproducing a stored prediction therefore requires more than the fitted oscillatory coefficients.
 
@@ -263,12 +260,11 @@ V. F. C. Antunes(2012) describes physical height marks at Viana do Castelo. C. A
 
 The measuring system acts on the tide before the least-squares fit sees a number. The Intergovernmental Oceanographic Commission(1985, 1994, 2002) treats gauge installation, sampling, quality control and datum continuity. For a linearised instrument with impulse response $K$, write an idealised sample at recorded time $t_i$ as
 
-$$y_i=b_i+\int_{-\infty}^{\infty}K(s)\,h(t_i-\delta_i-s)\,ds+\epsilon_i,\qquad
-\int K(s)\,ds=1.$$
+$$y_i=b_i+\int_{-\infty}^{\infty}K(s)\thinspace{}h(t_i-\delta_i-s)\thinspace{}ds+\epsilon_i,\qquad \int K(s)\thinspace{}ds=1.$$
 
-Here $b_i$ is an additive levelling error, $\delta_i$ is the amount by which the recorded clock is ahead of physical time and $\epsilon_i$ includes measurement noise. A constant $b_i$ can be absorbed by an intercept. A jump changes the spectrum, and a drifting $\delta_i$ gradually changes constituent phases. For an $e^{\mathrm i\omega t}$ input the complex gain of the instrument is $\int K(s)e^{-\mathrm i\omega s}\,ds$. This expression separates amplitude loss from delay.
+Here $b_i$ is an additive levelling error, $\delta_i$ is the amount by which the recorded clock is ahead of physical time and $\epsilon_i$ includes measurement noise. A constant $b_i$ can be absorbed by an intercept. A jump changes the spectrum, and a drifting $\delta_i$ gradually changes constituent phases. For an $e^{\mathrm i\omega t}$ input the complex gain of the instrument is $\int K(s)e^{-\mathrm i\omega s}\thinspace{}ds$. This expression separates amplitude loss from delay.
 
-An arithmetic mean over a uniform continuous interval of duration $\Delta$ centred on its timestamp multiplies a line by $\operatorname{sinc}(\omega\Delta/2)$, with $\operatorname{sinc}x=\sin(x)/x$ and value 1 at zero. If the timestamp marks the *end* of the same interval, the gain also contains $e^{-\mathrm i\omega\Delta/2}$. For a one-hour averaging period the amplitude ratios at the stored speeds are 0.98937 for `M2`, 0.95789 for `M4` and 0.90676 for `M6`. End-labelling adds a half-hour delay, equivalent to about $14.49^\circ$ at `M2`. An instantaneous hourly reading and an hourly average therefore require separate interpretation. The fitter accepts the submitted pairs as point values. It cannot infer an averaging kernel from the timestamp spacing.
+An arithmetic mean over a uniform continuous interval of duration $\Delta$ centred on its timestamp multiplies a line by $\mathrm{sinc}(\omega\Delta/2)$, with $\mathrm{sinc}\thinspace{}x=\sin(x)/x$ and value 1 at zero. If the timestamp marks the *end* of the same interval, the gain also contains $e^{-\mathrm i\omega\Delta/2}$. For a one-hour averaging period the amplitude ratios at the stored speeds are 0.98937 for `M2`, 0.95789 for `M4` and 0.90676 for `M6`. End-labelling adds a half-hour delay, equivalent to about $14.49^\circ$ at `M2`. An instantaneous hourly reading and an hourly average therefore require separate interpretation. The fitter accepts the submitted pairs as point values. It cannot infer an averaging kernel from the timestamp spacing.
 
 For exact uniform samples at frequency $f_s$, a cosine of frequency $f$ is indistinguishable at those samples from a cosine at $f+nf_s$ for any integer $n$. Reflection through zero frequency also changes the phase sign. With one sample at the same UTC hour each day, `M2` at $28.9841042/15=1.9322736$ cycles per day appears at about 0.0677264 cycles per day. Its alias period is 14.7653 days. `S2` then appears constant. An apparent fortnightly oscillation in this daily sample can originate entirely in the semidiurnal carrier. Filtering before decimation addresses this mechanism. Subtracting a trend afterwards cannot recover the missing information. In chapters 2–3, Parker(2007) distinguishes sampling effects from physical modulation.
 
@@ -280,7 +276,7 @@ A static pressure perturbation $\Delta p$ over an ocean in hydrostatic adjustmen
 
 $$\Delta\eta_{\mathrm{IB}}\simeq-\frac{\Delta p}{\rho g_0}.$$
 
-At $\rho=1025$ kg m$^{-3}$, a pressure decrease of 1 hPa corresponds to an elevation increase of approximately 9.95 mm. The idealisation neglects wind stress, basin boundaries, finite propagation speed and the spatial reference for the pressure anomaly. In a uniform shallow channel a steady along-channel wind stress $\tau_w$ balanced by hydrostatic pressure gradient would instead give $\partial_x\eta\simeq\tau_w/(\rho g_0D)$. These scales illustrate why an exposed shelf and a sheltered river reach can have different residuals. The tide executables accept no pressure or wind field. Neither adjustment is added during prediction.
+At $\rho=1025\thinspace{}\mathrm{kg}\thinspace{}\mathrm{m}^{-3}$, a pressure decrease of 1 hPa corresponds to an elevation increase of approximately 9.95 mm. The idealisation neglects wind stress, basin boundaries, finite propagation speed and the spatial reference for the pressure anomaly. In a uniform shallow channel a steady along-channel wind stress $\tau_w$ balanced by hydrostatic pressure gradient would instead give $\partial_x\eta\simeq\tau_w/(\rho g_0D)$. These scales illustrate why an exposed shelf and a sheltered river reach can have different residuals. The tide executables accept no pressure or wind field. Neither adjustment is added during prediction.
 
 #### Pressure correction of the Cascais observations
 
@@ -288,7 +284,7 @@ The observations in `cascais/harmgen_levels.txt` have already been corrected for
 
 $$h_{\mathrm{corrected}}=h_{\mathrm{observed}}+\frac{100(p-p_{\mathrm{ref}})}{\rho g_0}.$$
 
-The default reference is the mean of the hourly means for each pressure source. The run used $\rho=1025$ kg m$^{-3}$ and $g_0=9.80665$ m s$^{-2}$. The historical UHSLC record uses hourly ERA5 mean sea-level pressure at 38.75° N, 9.50° W. Each local gauge series uses its own barometer. During preprocessing, pressure was interpolated between readings from the same source up to three hours apart. Gaps in the water levels were preserved.
+The default reference is the mean of the hourly means for each pressure source. The run used $\rho=1025\thinspace{}\mathrm{kg}\thinspace{}\mathrm{m}^{-3}$ and $g_0=9.80665\thinspace{}\mathrm{m}\thinspace{}\mathrm{s}^{-2}$. The historical UHSLC record uses hourly ERA5 mean sea-level pressure at 38.75° N, 9.50° W. Each local gauge series uses its own barometer. During preprocessing, pressure was interpolated between readings from the same source up to three hours apart. Gaps in the water levels were preserved.
 
 | Water-level source | Accepted observations | With pressure correction |
 | --- | ---: | ---: |
@@ -338,20 +334,19 @@ $$p_y^{(r)}(t)=\sum_j a_{jy}\omega_j^r \cos\left(\theta_{jy}(t)+\frac{r\pi}{2}\r
 
 In particular, $p_y'=-\sum a\omega\sin\theta$ and $p_y''=-\sum a\omega^2\cos\theta$. The degree-to-radian and hour-to-second conversions are both essential. To express the same prediction at Greenwich, use the lag $g_{G,j}=(g_j-\sigma_j q/3600)\bmod 360^\circ$. All Portuguese reference meridians in this edition are zero, including those in the Azores. Civil time at an Azorean port is a separate issue. The program applies the stored annual argument once. Adding a second nodal phase correction would duplicate $u$.
 
-For conversion to feet divide metres by 0.3048. For conversion to metres multiply feet by 0.3048. Convert offsets and predictions consistently. Ordinary signed current harmonics in knots use the additive form above. For a hydraulic record in `knots^2` the program first computes the oscillatory sum, applies $\operatorname{sgn}(p)\sqrt{|p|}$, then adds the current datum in knots. Because the transform is monotone, the extremum search can work on the underlying sum. A current sign describes a direction on a specified axis. It is not a water height or a two-dimensional velocity field.
+For conversion to feet divide metres by 0.3048. For conversion to metres multiply feet by 0.3048. Convert offsets and predictions consistently. Ordinary signed current harmonics in knots use the additive form above. For a hydraulic record in `knots^2` the program first computes the oscillatory sum, applies $\mathrm{sgn}(p)\sqrt{|p|}$, then adds the current datum in knots. Because the transform is monotone, the extremum search can work on the underlying sum. A current sign describes a direction on a specified axis. It is not a water height or a two-dimensional velocity field.
 
 #### Complex representation and the sign of a clock error
 
 A useful way to audit the phase convention is to write one native reference term as
 
-$$\operatorname{Re}\left\{A_j e^{-\mathrm i g_j^*}\,f_{jy}e^{\mathrm i E_{jy}^*}
-                  e^{\mathrm i\omega_j(\tau_y+q)}\right\},$$
+$$\mathrm{Re}\left\lbrace A_j e^{-\mathrm i g_j^{\ast}}\thinspace{}f_{jy}e^{\mathrm i E_{jy}^{\ast}} e^{\mathrm i\omega_j(\tau_y+q)}\right\rbrace,$$
 
 where a star on a degree-valued angle here means conversion to radians. A change of angular origin applied equally to $E$ and $g$ leaves their difference unchanged. Reversing the sign of a phase, adding a meridian with the wrong sign, or combining a phase from one system with an argument from another changes the physical prediction. Foreman, Cherniawsky and Ballantyne(2009) describe harmonic analysis with explicit astronomical variation. Here the TCD annual rows and harmonic meridian completely specify the rotation applied to each fitted coefficient.
 
 Assume that a sample measured at $t$ is labelled $t'=t+\delta$ and fitted against the displaced timestamps. For a single fixed-frequency component wholly inside one annual solution,
 
-$$A\cos(\omega t-g^*)=A\cos\{\omega t'-(g^*+\omega\delta)\}.$$
+$$A\cos(\omega t-g^{\ast})=A\cos\lbrace \omega t'-(g^{\ast}+\omega\delta)\rbrace.$$
 
 A clock advanced by one hour therefore advances the fitted lag by $28.9841042^\circ$ for `M2` and $15.0410686^\circ$ for `K1`. In contrast, evaluating an existing model an hour late advances its *argument*. The maximum absolute discrepancy of one unmodulated sinusoid over a cycle is
 
@@ -391,7 +386,7 @@ A local maximum has a change of sign of $p'$ from positive to negative. A local 
 
 The Rust predictor precomputes upper bounds on derivative magnitudes. Define the following maxima over available annual rows and bounds on the dimensional derivatives of the blend weight.
 
-$$D_r=\max_y\sum_j|a_{jy}|\,|\omega_j|^r,\quad W_1=\frac{15}{16B},\quad W_2=\frac{2.5}{\sqrt3 B^2},\quad W_3=\frac{7.5}{B^3}.$$
+$$D_r=\max_y\sum_j|a_{jy}|\thinspace{}|\omega_j|^r,\quad W_1=\frac{15}{16B},\quad W_2=\frac{2.5}{\sqrt3 B^2},\quad W_3=\frac{7.5}{B^3}.$$
 
 Applying the product rule and bounding a difference by the sum of magnitudes yields the search bounds with the program's safety margin,
 
@@ -399,9 +394,9 @@ $$M_2=1.1(D_2+4W_1D_1+2W_2D_0),$$
 
 $$M_3=1.1(D_3+6W_1D_2+6W_2D_1+2W_3D_0).$$
 
-Use consistent units for slopes and bounds. At a search point let $u=|p'|$, $k=-\operatorname{sgn}(p')p''$ and $r=\sqrt{k^2+2M_3u}$. A Lipschitz bound gives $s_1=u/M_2$. The positive root of $-u+ks+M_3s^2/2=0$ gives a second step,
+Use consistent units for slopes and bounds. At a search point let $u=|p'|$, $k=-\mathrm{sgn}(p')p''$ and $r=\sqrt{k^2+2M_3u}$. A Lipschitz bound gives $s_1=u/M_2$. The positive root of $-u+ks+M_3s^2/2=0$ gives a second step,
 
-$$s_2=\begin{cases} 2u/(r+k), & k\ge0,\\ (r-k)/M_3, & k<0 . \end{cases} \qquad s=\min\{900,\max\{1,\lfloor0.8\max(s_1,s_2)\rfloor\}\}.$$
+$$s_2=\begin{cases} 2u/(r+k), & k\ge0,\cr (r-k)/M_3, & k<0 . \end{cases} \qquad s=\min\lbrace 900,\max\lbrace 1,\lfloor0.8\max(s_1,s_2)\rfloor\rbrace \rbrace.$$
 
 The first expression for $s_2$ reduces subtractive cancellation. A non-finite step falls back to one second in the Rust search. The algorithm advances until it brackets the next sign reversal, then bisects to an exact integer root or the first whole second on the far side of the crossing. An initially zero slope is advanced to obtain a direction. The one-second numerical resolution describes this discretisation alone. Timing uncertainty from the physical model can be much larger, especially for shallow or double turns.
 
@@ -409,11 +404,11 @@ The first expression for $s_2$ reduces subtractive cancellation. A non-finite st
 
 A subordinate record has a parent station and corrections for maximum and minimum events. A signed offset of `-01:30` means $-5400$ s. The magnitude of a packed HHMM value $v$ converts to $3600\lfloor |v|/100\rfloor+60(|v|\bmod100)$, then takes the original sign. A zero multiplier in the legacy offset representation means unity. A reference event $(t_i,h_i)$ of type $e$ maps to
 
-$$T_i=t_i+d_e,\qquad H_i=m_e h_i+b_e,\qquad e\in\{\mathrm{high},\mathrm{low}\}.$$
+$$T_i=t_i+d_e,\qquad H_i=m_e h_i+b_e,\qquad e\in\lbrace \mathrm{high},\mathrm{low}\rbrace.$$
 
-When the two corrections coincide and compatible slack and hydraulic conditions hold, the program absorbs them into the harmonic model in Section 3.1. Otherwise it corrects and sorts individual events. For $T_L\le t<T_R$, set
+When the two corrections coincide and compatible slack and hydraulic conditions hold, the program absorbs them into the harmonic model in Section 3.1. Otherwise it corrects and sorts individual events. For $T_L\le t < T_R$, set
 
-$$\alpha=\frac{t-T_L}{T_R-T_L},\qquad v=t_L+\operatorname{trunc}\big[\alpha(t_R-t_L)\big].$$
+$$\alpha=\frac{t-T_L}{T_R-T_L},\qquad v=t_L+\mathrm{trunc}\big[\alpha(t_R-t_L)\big].$$
 
 For the uncorrected reference curve $h_{\mathrm{ref}}$ the interpolated result is
 
@@ -427,17 +422,17 @@ For an ordinary reference with a constant multiplier and delay, a single annual 
 
 **Ericeira at 03:00 UTC on 1 January 2026.** The first high and following low in the Cascais browser prediction occur at 00:09:52 and 06:28:50. Their corrected times at Ericeira are 00:10:52 and 06:28:50. Counting seconds from midnight, the requested time maps to
 
-$$v=592+\operatorname{trunc}\left[(23330-592)\frac{10800-652}{23330-652}\right]=10766.$$
+$$v=592+\mathrm{trunc}\left[(23330-592)\frac{10800-652}{23330-652}\right]=10766.$$
 
 The program therefore evaluates the parent at 02:59:26. Since both multipliers are 1.05 and both additions vanish, the height interpolation reduces to $1.05h_{\mathrm{ref}}(v)$. At the mapped instant the parent has 2.51488347 m, giving 2.640628 m at Ericeira. Multiplying the *simultaneous* parent result of 2.509654 m by 1.05 would give 2.635136 m. The 5.5 mm difference at this instant arises from the time mapping alone. At a different slope the discrepancy will change.
 
 ### 3.5 Thresholds and currents
 
-For a fixed level $c$ the event routine brackets and bisects a zero of $h(t)-c$ between successive turns. For hydraulic flow use $\operatorname{sgn}(c-Z_0)(c-Z_0)^2$ as the target in the underlying quantity, with the effective datum substituted if adjusted. For unequal subordinate corrections first invert the endpoint transformation,
+For a fixed level $c$ the event routine brackets and bisects a zero of $h(t)-c$ between successive turns. For hydraulic flow use $\mathrm{sgn}(c-Z_0)(c-Z_0)^2$ as the target in the underlying quantity, with the effective datum substituted if adjusted. For unequal subordinate corrections first invert the endpoint transformation,
 
 $$c_{\mathrm{ref}}=h_L+(h_R-h_L)\frac{c-H_L}{H_R-H_L},$$
 
-$$T_c=T_L+\operatorname{trunc}\left[(T_R-T_L)\frac{t_c-t_L}{t_R-t_L}\right].$$
+$$T_c=T_L+\mathrm{trunc}\left[(T_R-T_L)\frac{t_c-t_L}{t_R-t_L}\right].$$
 
 Here $t_c$ is the crossing found on the parent. Equal corrected endpoints provide no distinct target through this inverse. An exact endpoint can be returned. Positive-going and negative-going crossings are classified separately. For currents the zero crossing is slack. Explicit flood and ebb time corrections take precedence where provided. Missing slack corrections can be obtained from the corrected crossing construction. For a maximum still below zero, the code uses the minimum-side level correction and the ebb time if present. A minimum still above zero uses the maximum-side correction and the flood time if present. These cases distinguish a weak turn within one direction of flow from a true reversal.
 
@@ -445,7 +440,7 @@ Here $t_c$ is the crossing found on the parent. Equal corrected endpoints provid
 
 The default is inference off. With `-in y` the programs require nonzero `M2`, `S2`, `O1` and `K1`, suitable speed separations and complete arrays. Only a named slot with **both amplitude and epoch zero** is eligible. For a group with anchors $l,h$, coefficient $c_j$ and divisor $C$, the implemented rule is
 
-$$A_j=A_l\,c_j/C,\qquad g_j=g_l+\frac{\sigma_j-\sigma_l}{\sigma_h-\sigma_l}(g_h-g_l).$$
+$$A_j=A_l\thinspace{}c_j/C,\qquad g_j=g_l+\frac{\sigma_j-\sigma_l}{\sigma_h-\sigma_l}(g_h-g_l).$$
 
 If the anchor phase difference exceeds $180^\circ$ in magnitude, add $360^\circ$ to the smaller phase first. Frequencies outside the anchor interval imply extrapolation. These are prescribed ratios and phase estimates, without independent local fits.
 
@@ -481,7 +476,7 @@ Use the 145-term browser model for Cascais at 01:00 UTC on 1 January 2026. The e
 | P1 | 0.02178045 | 44.260374 | 349.33 | 1.0000 | 320.0286 | +0.016692 |
 | Q1 | 0.01763402 | 261.527809 | 43.96 | 1.1668 | 155.8309 | −0.018772 |
 
-The eight terms sum to $+1.085363377$ m. The other 137 terms contribute $-0.032576896$ m. Adding $Z_0$ gives **3.352786481 m**. The first and second time derivatives of the full expansion are approximately $-0.219924$ m h$^{-1}$ and $-0.256416$ m h$^{-2}$. The surface is falling after the high at 00:09:52. The search in Section 3.3 uses seconds.
+The eight terms sum to $+1.085363377$ m. The other 137 terms contribute $-0.032576896$ m. Adding $Z_0$ gives **3.352786481 m**. The first and second time derivatives of the full expansion are approximately $-0.219924\thinspace{}\mathrm{m}\thinspace{}\mathrm{h}^{-1}$ and $-0.256416\thinspace{}\mathrm{m}\thinspace{}\mathrm{h}^{-2}$. The surface is falling after the high at 00:09:52. The search in Section 3.3 uses seconds.
 
 Run the following command in the Portuguese database directory described in Section 4.3.
 
@@ -496,8 +491,7 @@ At Unix time `1767229200`, `tide.exe` gives `3.353068` m. The database stores am
 
 Let $\mathcal O$ denote the omitted constituents of a reference-station reconstruction with the same datum, clock and retained constants. Within one annual solution the discrepancy obeys
 
-$$|\Delta h(t)|\leq\sum_{j\in\mathcal O}A_j f_{jy},\qquad
-|\Delta h^{(r)}(t)|\leq\sum_{j\in\mathcal O}A_j f_{jy}|\omega_j|^r.$$
+$$|\Delta h(t)|\leq\sum_{j\in\mathcal O}A_j f_{jy},\qquad |\Delta h^{(r)}(t)|\leq\sum_{j\in\mathcal O}A_j f_{jy}|\omega_j|^r.$$
 
 For heights in the year transition, the convex blend preserves the larger of the neighbouring height bounds. Derivatives there require the additional product terms in Section 3.2. The bounds assume no refitting. They show why a threshold on individual amplitude gives no equivalent threshold on total error. A small overtide can have disproportionate influence on curvature because the second derivative weights it by $\omega_j^2$.
 
@@ -553,7 +547,7 @@ A reproducible comparison begins with the physical quantity on each side. The sa
 | `tide_portugal.html` | Embedded station model, computed events and stored statistics | Match the embedded edition and compare in UTC over shared years. The statistics refer to the reference period even when the displayed prediction spans one month. |
 | `tide_kelvin.html` | Selected station’s prediction and the ten-crank pen trace | Select Cascais and compare the two curves at the UTC instants in Section 14.3. |
 | `tide_machine.html` | Component shapes and positions in the FreeCAD assembly | Isolate a component and compare it with the same part in `kelvin_drive.FCStd` from the same viewing direction. |
-| `kelvin/kelvin_drive.FCStd` | Handwheel angle, cord length and pen height | Select the Cascais demonstration setting. Section 14.3 gives the pen reading at zero and one handwheel revolution. |
+| `kelvin_drive.FCStd` | Handwheel angle, cord length and pen height | Select the Cascais demonstration setting. Section 14.3 gives the pen reading at zero and one handwheel revolution. |
 
 The most informative order for diagnosing a discrepancy is to compare one annual argument and factor, then one constituent contribution, then the total height at the same instant, then an extremum and finally its printed label. A mismatch that first appears at the last step can be explained by rounding or zone conversion without changing the harmonic constants.
 
@@ -779,13 +773,13 @@ tide.exe -l "Cascais" -ms -z -um ^
 
 The interval graph shares one axis and one set of levels across PNG, SVG and the SVG embedded in an HTML page. For width $W$ pixels, integer column coordinate $0\leq x\leq W$ and elapsed span $D=t_1-t_0$ seconds, the plotting time is
 
-$$t_x=t_0+\operatorname{round}\left(\frac{xD}{W}\right).$$
+$$t_x=t_0+\mathrm{round}\left(\frac{xD}{W}\right).$$
 
 The right boundary closes the plotted curve. Events and numerical samples use the half-open interval $[t_0,t_1)$. The vertical scale includes predicted extrema, the selected mark level and zero for currents. On long spans, extrema between columns contribute to the displayed range. Where labels would overlap, the plot displays a subset. Use `-mp` for a chronological record of every selected event. The regular series plot in `-mm` joins levels sampled at the specified interval and ends at the last sample. Graph CSV contains the corresponding series at the interval selected by `-s`.
 
 The clock displays the level at the selected start time, the curve and the next turning events within the interval. Its default start is the current instant. HTML plots include a movable cursor that responds to pointer input and the left and right arrow keys. The readout shows station time and zone, or UTC with `-z`. All styles, scripts and graphics are embedded in the document.
 
-The text graph uses an aspect parameter $a$ and height $H$ to select a nominal time step of $\max(1,\operatorname{round}(56160/(2.5Ha)))$ seconds per character. The text banner uses $0.6a$ in place of $2.5a$ and derives its width from the interval. Minimum dimensions are 10 characters for text and 64 pixels for graphics. Graph images use the specified dimensions. Event and calendar images expand where necessary to display the rows.
+The text graph uses an aspect parameter $a$ and height $H$ to select a nominal time step of $\max(1,\mathrm{round}(56160/(2.5Ha)))$ seconds per character. The text banner uses $0.6a$ in place of $2.5a$ and derives its width from the interval. Minimum dimensions are 10 characters for text and 64 pixels for graphics. Graph images use the specified dimensions. Event and calendar images expand where necessary to display the rows.
 
 - `-gw`, `-gh` and `-cw`, `-ch` — Pixel width and height for graphs and clocks. The clock defaults to 84 by 312. The interval graph defaults to 960 by 312.
 - `-tw`, `-th`, `-ga` — Text width and height, initially 79 by 24, and graph aspect. The aspect controls vertical padding in interval graphics.
@@ -974,7 +968,7 @@ The prediction engine solves for high and low waters at one-second resolution. F
 
 To include turns that can round into the displayed year, the engine searches the UTC interval
 
-$$[t_y-o_{\max}-30,\;t_{y+1}-o_{\min}-30),$$
+$$[t_y-o_{\max}-30,\thickspace{}t_{y+1}-o_{\min}-30),$$
 
 where $t_y$ and $t_{y+1}$ are the UTC starts of successive calendar years and $o_{\max}$ and $o_{\min}$ are the largest and smallest possible clock offsets in seconds. The displayed date determines which events appear in the table.
 
@@ -1042,9 +1036,9 @@ It interpolates crossing times within each phase segment and rounds to seconds. 
 
 For lunar phase time $P_i$, the search window extends from $(P_{i-1}+P_i)/2$ up to $(P_i+P_{i+1})/2$. Incomplete windows are discarded. For each four consecutive alternating extrema spanning at most 27 hours, compute
 
-$$H_*=(H_1+H_2)/2,\qquad L_*=(L_1+L_2)/2,\qquad R_*=H_*-L_*.$$
+$$H_{\ast}=(H_1+H_2)/2,\qquad L_{\ast}=(L_1+L_2)/2,\qquad R_{\ast}=H_{\ast}-L_{\ast}.$$
 
-Require a positive range. Select the greatest $R_*$ around new and full moon and the least around first and last quarter. Average the selected highs and lows separately to obtain MHWS, MLWS, MHWN and MLWN. Signed phase lag in hours is $(\lfloor(t_1+t_4)/2\rfloor-P_i)/3600$. The eligibility check excludes diurnal form factors and, when complete lunar days are available, requires more than half of those days to have at least two highs and two lows. These operational definitions accommodate local delay. An average of all high waters on the dates of syzygy would give a different statistic.
+Require a positive range. Select the greatest $R_{\ast}$ around new and full moon and the least around first and last quarter. Average the selected highs and lows separately to obtain MHWS, MLWS, MHWN and MLWN. Signed phase lag in hours is $(\lfloor(t_1+t_4)/2\rfloor-P_i)/3600$. The eligibility check excludes diurnal form factors and, when complete lunar days are available, requires more than half of those days to have at least two highs and two lows. These operational definitions accommodate local delay. An average of all high waters on the dates of syzygy would give a different statistic.
 
 ### 7.4 Ranges, classification and harmonic diagnostics
 
@@ -1065,7 +1059,7 @@ Extreme events can be years apart. A successive range uses an adjacent high and 
 
 The form factor and the fractional squared-amplitude share are
 
-$$F=\frac{A_{K1}+A_{O1}}{A_{M2}+A_{S2}},\qquad s_j=100\,\frac{A_j^2}{\sum_k A_k^2}.$$
+$$F=\frac{A_{K1}+A_{O1}}{A_{M2}+A_{S2}},\qquad s_j=100\thinspace{}\frac{A_j^2}{\sum_k A_k^2}.$$
 
 The form factor is unavailable without the required anchors. The program uses semidiurnal for $F<0.25$, mixed mainly semidiurnal for $0.25\le F<1.5$, mixed mainly diurnal for $1.5\le F<3$ and diurnal for $F\ge3$. Mean spring range in metres gives the separate size classes microtidal below 2, mesotidal from 2 to below 4, macrotidal from 4 to below 6 and hypertidal from 6 upwards.
 
@@ -1077,7 +1071,7 @@ For $N$ values $x_i$ let $\bar x=N^{-1}\sum x_i$ and $\mu_k=N^{-1}\sum(x_i-\bar 
 
 For a threshold $c$ bracketed by adjacent knots, linear interpolation gives
 
-$$t_c=t_i+\frac{c-h_i}{h_{i+1}-h_i}(t_{i+1}-t_i),\qquad P_{>}(c)=\frac{100}{D}\int_{t_b}^{t_e}\mathbf 1_{h(t)>c}\,dt .$$
+$$t_c=t_i+\frac{c-h_i}{h_{i+1}-h_i}(t_{i+1}-t_i),\qquad P_{>}(c)=\frac{100}{D}\int_{t_b}^{t_e}\mathbf 1_{h(t)>c}\thinspace{}dt .$$
 
 The threshold report counts upward and downward transitions, times strictly above and below, time equal to the level on flat segments and durations of continuous runs clipped at both interval boundaries. Annualisation uses 365.2425 days. The multi-level calculation accumulates the proportional duration of each sloping segment across a grid of levels. The resulting duration curve is descriptive of the selected deterministic series. For precise times at one mark use Chapter 5's harmonic crossing solver. Refine the statistics grid to check the convergence of integrated quantities.
 
@@ -1111,10 +1105,9 @@ The HAT and LAT labels are reserved for spans of at least 19 calendar years. Sho
 
 ### 7.7 The time spent at a level and the distribution of turns
 
-Consider a single sinusoid $h=Z_0+A\cos\theta$ observed uniformly in time over an integer number of periods. The phase is uniform on $[0,2\pi)$. Two phases in a cycle map to each interior level. Changing variables using $|dh/d\theta|=A|\sin\theta|$ gives the continuous time-density and exceedance fraction for $Z_0-A<c<Z_0+A$,
+Consider a single sinusoid $h=Z_0+A\cos\theta$ observed uniformly in time over an integer number of periods. The phase is uniform on $[0,2\pi)$. Two phases in a cycle map to each interior level. Changing variables using $|dh/d\theta|=A|\sin\theta|$ gives the continuous time-density and exceedance fraction for $Z_0-A < c < Z_0+A$,
 
-$$p_h(c)=\frac{1}{\pi\sqrt{A^2-(c-Z_0)^2}},\qquad
-\Pr(h>c)=\frac{1}{\pi}\arccos\left(\frac{c-Z_0}{A}\right).$$
+$$p_h(c)=\frac{1}{\pi\sqrt{A^2-(c-Z_0)^2}},\qquad \Pr(h>c)=\frac{1}{\pi}\arccos\left(\frac{c-Z_0}{A}\right).$$
 
 The exceedance fraction is one at or below the lower endpoint and zero at or above the upper endpoint, because each isolated turn has zero duration. The density is large near either turn, where the surface changes slowly. The mean is $Z_0$ and the variance is $A^2/2$. By contrast, the list of turning heights contains only $Z_0+A$ and $Z_0-A$. Its variance with equal counts is $A^2$. The distinction persists for a many-line tide, although the simple density no longer applies. Chapter 5 of Boon(2004) and the handbook by NOAA(2003) provide the hydrographic context for choosing the population of observations underlying a datum.
 
@@ -1227,17 +1220,17 @@ $$\cos I =\cos\epsilon\cos i-\sin\epsilon\sin i\cos N,$$
 
 $$\sin\nu=\sin i\sin N/\sin I,$$
 
-$$\xi=N-\operatorname{atan2}\left(\frac{\sin\epsilon\sin N}{\sin I}, \cos N\cos\nu+\sin N\sin\nu\cos\epsilon\right),$$
+$$\xi=N-\mathrm{atan2}\left(\frac{\sin\epsilon\sin N}{\sin I}, \cos N\cos\nu+\sin N\sin\nu\cos\epsilon\right),$$
 
-$$\nu'=\operatorname{atan2}(\sin 2I\sin\nu,\sin 2I\cos\nu+0.3347),$$
+$$\nu'=\mathrm{atan2}(\sin 2I\sin\nu,\sin 2I\cos\nu+0.3347),$$
 
-$$2\nu''=\operatorname{atan2}(\sin^2 I\sin 2\nu,\sin^2 I\cos 2\nu+0.0727).$$
+$$2\nu''=\mathrm{atan2}(\sin^2 I\sin 2\nu,\sin^2 I\cos 2\nu+0.0727).$$
 
 With $P=p-\xi$, put
 
-$$Q=\operatorname{atan2}(0.483\sin P,\cos P),$$
+$$Q=\mathrm{atan2}(0.483\sin P,\cos P),$$
 
-$$R=\operatorname{atan2}(\sin 2P,\cot^2(I/2)/6-\cos 2P),$$
+$$R=\mathrm{atan2}(\sin 2P,\cot^2(I/2)/6-\cos 2P),$$
 
 $$Q_a=(2.31+1.435\cos 2P)^{-1/2},$$
 
@@ -1282,7 +1275,7 @@ A `Doodson` record gives the six primary coefficients and a satellite count, fol
 
 $$C=1+\sum_k r_k\cos\beta_k,\quad S=\sum_k r_k\sin\beta_k,$$
 
-$$f=\sqrt{C^2+S^2},\quad E=(\mathbf v\cdot\mathbf V+\operatorname{atan2}(S,C))\bmod360^\circ .$$
+$$f=\sqrt{C^2+S^2},\quad E=(\mathbf v\cdot\mathbf V+\mathrm{atan2}(S,C))\bmod360^\circ .$$
 
 The primary speed here is $\mathbf v\cdot\mathbf V'/876600$. The parser limits the declared satellite count to 4,096. Text output gives speeds to seven decimals, arguments to two and factors to four, in constituent-major order. The blocks contain one value per year per constituent and end with `*END*` delimiters. Keep the order when constructing reference records.
 
@@ -1305,9 +1298,9 @@ A useful test of the order of operations is `M4`. At the displayed precision the
 
 Suppose two catalogues give the same speed but annual quantities $(f_y,E_y)$ and $(f'_y,E'_y)$ for a shared name. With a fixed time origin and common meridian, the two predicted contributions agree at all times in a year precisely when their complex coefficients agree,
 
-$$A f_y e^{\mathrm i(E_y^*-g^*)}=A' f'_y e^{\mathrm i(E_y^{\prime *}-g^{\prime *})}.$$
+$$A f_y e^{\mathrm i(E_y^{\ast}-g^{\ast})}=A' f'_y e^{\mathrm i(E_y^{\prime\ast}-g^{\prime\ast})}.$$
 
-For positive factors one can set $A'=A f_y/f'_y$ and $g'=g+E'_y-E_y$ modulo $360^\circ$. A single stationary pair works across all years only if the required amplitude ratio and phase difference remain constant. If the speeds differ, a phase matched at one instant also drifts as $\Delta\sigma\,\Delta t$ in degrees for elapsed hours $\Delta t$. The equality criterion concerns nonzero individual lines and assumes the other terms are unchanged.
+For positive factors one can set $A'=A f_y/f'_y$ and $g'=g+E'_y-E_y$ modulo $360^\circ$. A single stationary pair works across all years only if the required amplitude ratio and phase difference remain constant. If the speeds differ, a phase matched at one instant also drifts as $\Delta\sigma\thinspace{}\Delta t$ in degrees for elapsed hours $\Delta t$. The equality criterion concerns nonzero individual lines and assumes the other terms are unchanged.
 
 This is why the case-insensitive name matching in the merged catalogue has physical consequences. It selects a common astronomical definition with Portuguese precedence. It cannot generally preserve a different multi-year world calibration solely by renaming a constituent. The underlying data source is part of the specification of a prediction, even when two station records print the same local constants.
 
@@ -1323,15 +1316,15 @@ $$X_{i0}=1,\qquad X_{i,2j-1}=f_{j,y_i}\cos\phi_{ij},\qquad X_{i,2j}=f_{j,y_i}\si
 
 The least-squares estimator and polar conversion are
 
-$$\widehat{\beta}=\arg\min_{\beta}\|X\beta-\mathbf y\|_2^2.$$
+$$\widehat{\beta}=\arg\min_{\beta}\Vert X\beta-\mathbf y\Vert_2^2.$$
 
-$$A_j=\sqrt{C_j^2+S_j^2},\qquad g_j=\left[\frac{180}{\pi}\operatorname{atan2}(S_j,C_j)\right]\bmod360^\circ .$$
+$$A_j=\sqrt{C_j^2+S_j^2},\qquad g_j=\left[\frac{180}{\pi}\mathrm{atan2}(S_j,C_j)\right]\bmod360^\circ .$$
 
 Here $\beta=(Z_0,C_1,S_1,\ldots,C_K,S_K)^{\mathsf T}$ is the coefficient vector and $C\cos\phi+S\sin\phi=A\cos(\phi-g)$ in consistent angular units. The positive sine coefficient gives the subtracted lag in the predictor. Phase becomes unstable as amplitude approaches zero. The intercept is fitted jointly. `--datum_override` changes the datum value written to SQL while retaining the fitted harmonics. `--datum` names the vertical reference. Neither option performs a geodetic transformation.
 
 The default compatibility path rounds speed to seven decimals and factors to four. It transports the argument to the Unix origin with the original speed, normalises it to 16 decimals and reconstructs the annual phase with the rounded speed. For $H_y=t_y/3600$ hours and rounded speed $\tilde\sigma$, the effective initial angle in degrees is
 
-$$\widetilde E_y=\tilde\sigma H_y+\operatorname{round}_{16}\big[(E_y-\sigma H_y)\bmod360^\circ\big].$$
+$$\widetilde E_y=\tilde\sigma H_y+\mathrm{round}_{16}\big[(E_y-\sigma H_y)\bmod360^\circ\big].$$
 
 `--full-precision` retains the internal astronomical values. Fitting uses per-year rows directly. The prediction-time blend of Chapter 3 is a separate operation. Consequently a reconstructed TCD curve can differ slightly from the unquantised fit even with the same observations.
 
@@ -1343,7 +1336,7 @@ At uniform interval $\Delta t$ hours the nominal Nyquist frequency is $1/(2\Delt
 
 The solver builds the normal matrix and right-hand side in blocks. On regular grids, products of sines and cosines reduce to trigonometric sums. For phase increment $d$ reduced to the principal interval, the identity used in `trig_sum` is
 
-$$\sum_{k=0}^{n-1}e^{\mathrm i(\phi+kd)} =n\frac{\operatorname{sinc}(nd/2)}{\operatorname{sinc}(d/2)} e^{\mathrm i[\phi+(n-1)d/2]},\qquad \operatorname{sinc}(x)=\frac{\sin x}{x}.$$
+$$\sum_{k=0}^{n-1}e^{\mathrm i(\phi+kd)} =n\frac{\mathrm{sinc}(nd/2)}{\mathrm{sinc}(d/2)} e^{\mathrm i[\phi+(n-1)d/2]},\qquad \mathrm{sinc}(x)=\frac{\sin x}{x}.$$
 
 For $|x|<10^{-4}$ it uses $1-x^2/6+x^4/120$. Compensated corrections account for gaps in suitable grids. Direct phase evaluation, annual rotations and periodically re-anchored recurrences reduce repeated trigonometric work. CPU feature tests choose available vector kernels. The memory budget controls numerical workspace, separate from the observation storage and program overhead.
 
@@ -1391,8 +1384,7 @@ The SQL file contains a temporary constants table with name, amplitude and phase
 
 Godin(1972) and section 3.3 of Parker(2007) motivate the synodic or Rayleigh separation test by the time required for two lines to move through a full relative cycle. To see the limitation of that test, consider the two complex unit-amplitude regressors $\exp(\mathrm i\omega_1t)$ and $\exp(\mathrm i\omega_2t)$. Normalise the inner product over an uninterrupted interval of duration $T$ centred on $t_c$. With $\Delta\omega=\omega_2-\omega_1$,
 
-$$\rho_{12}=\frac1T\int_{t_c-T/2}^{t_c+T/2}e^{\mathrm i\Delta\omega t}\,dt
-=e^{\mathrm i\Delta\omega t_c}\operatorname{sinc}\left(\frac{\Delta\omega T}{2}\right).$$
+$$\rho_{12}=\frac1T\int_{t_c-T/2}^{t_c+T/2}e^{\mathrm i\Delta\omega t}\thinspace{}dt =e^{\mathrm i\Delta\omega t_c}\mathrm{sinc}\left(\frac{\Delta\omega T}{2}\right).$$
 
 The first zero occurs at $T_R=2\pi/|\Delta\omega|$. The two-column normalised Gram matrix has diagonal entries 1 and off-diagonal entries $\rho_{12}$ and its conjugate. Its eigenvalues are $1\pm|\rho_{12}|$. The corresponding two-column design has condition number $\sqrt{(1+|\rho_{12}|)/(1-|\rho_{12}|)}$. Almost coincident lines can therefore produce nearly interchangeable fits even when the predicted sum looks smooth.
 
@@ -1415,8 +1407,7 @@ With fixed complex exponentials the magnitude of the pairwise coherence is $|W(\
 
 The first column of $X$ is constant. Consequently the ordinary least-squares normal equation for the intercept gives
 
-$$\widehat Z_0=\bar y-\sum_j\left(\widehat C_j\overline{f_j\cos\phi_j}
-                                  +\widehat S_j\overline{f_j\sin\phi_j}\right).$$
+$$\widehat Z_0=\bar y-\sum_j\left(\widehat C_j\overline{f_j\cos\phi_j} +\widehat S_j\overline{f_j\sin\phi_j}\right).$$
 
 The harmonic columns need not have zero sample means. A record starting near high water, or missing more low waters than high waters, illustrates the mechanism. In the Portuguese processing sequence, consider three distinct quantities.
 
@@ -1438,13 +1429,13 @@ Replacing a fitted intercept by $Z_{\mathrm{out}}$ leaves all oscillatory coeffi
 
 The distinction also matters for trends. Let $d$ contain centred observation times and define $P_d=d(d^\mathsf T d)^{-1}d^\mathsf T$ when $d$ has nonzero norm. The mean-preserving detrend is $(I-P_d)\mathbf y$. A simultaneous least-squares fit of a trend and the harmonic design $X$ would minimise
 
-$$\left\|(I-P_d)\mathbf y-(I-P_d)X\beta\right\|_2^2.$$
+$$\left\Vert (I-P_d)\mathbf y-(I-P_d)X\beta\right\Vert_2^2.$$
 
 Detrending the observations alone and fitting the original $X$ can give different coefficients whenever $d^\mathsf T X$ is nonzero. Annual and long-period components are particularly sensitive on short or irregular records. The displayed equation describes a diagnostic alternative. The Portuguese workflow fits its already detrended input, and `harmgen.exe` has no independent trend column in the stated design.
 
 To examine omissions, let the true sampled signal be $X\beta+Z\gamma+\epsilon$, with $Z$ containing lines excluded from the fit. Under full column rank of $X$ and zero-mean noise,
 
-$$\operatorname{E}[\widehat\beta]-\beta=(X^\mathsf T X)^{-1}X^\mathsf T Z\gamma.$$
+$$\mathrm{E}[\widehat\beta]-\beta=(X^\mathsf T X)^{-1}X^\mathsf T Z\gamma.$$
 
 This identity explains why a reduced fit generally changes even the retained constants. Section 3.8 deliberately *deletes* existing terms without re-estimation, whereas the reduced analysis in Chapter 16 fits a smaller basis anew. These answer different questions. Prescribed inference in Section 3.6 is a third operation because it supplies missing constants using anchor relationships.
 
@@ -1458,26 +1449,23 @@ The algebra indicates the quantity to estimate. Serially correlated surge, seaso
 
 For one line, let $V_{CS}$ be the covariance of its cosine and sine coefficients. The local transformation to amplitude and phase in radians has Jacobian
 
-$$J=\begin{pmatrix} C/A & S/A \\ -S/A^2 & C/A^2 \end{pmatrix},
-\qquad V_{A,g^*}\simeq J V_{CS}J^\mathsf T.$$
+$$J=\begin{pmatrix} C/A & S/A \cr -S/A^2 & C/A^2 \end{pmatrix}, \qquad V_{A,g^{\ast}}\simeq J V_{CS}J^\mathsf T.$$
 
 The second row becomes singular as $A$ approaches zero. For weak constituents an uncertainty region in the $(C,S)$ plane can include the origin, where phase has no definition. In that case a symmetric interval around one wrapped phase can be misleading. A reported phase to two decimal places describes storage precision.
 
-For a fixed reference model with prediction row $\mathbf x_*^\mathsf T$ in the same basis as the fitted coefficients, coefficient uncertainty contributes $\mathbf x_*^\mathsf T V_\beta\mathbf x_*$ to the prediction variance. The off-diagonal terms matter for poorly separated lines. For a fixed exported datum remove the fitted-intercept contribution and model any datum uncertainty separately. With an annual blend use the correspondingly blended prediction row. This calculation addresses uncertainty in the estimated harmonic signal. Predicting an actual observation also requires the variability of the unresolved processes and any dependence on the estimated signal. Neither the Rust fitter nor the browser supplies these confidence intervals.
+For a fixed reference model with prediction row $\mathbf x_{\ast}^\mathsf T$ in the same basis as the fitted coefficients, coefficient uncertainty contributes $\mathbf x_{\ast}^\mathsf T V_\beta\mathbf x_{\ast}$ to the prediction variance. The off-diagonal terms matter for poorly separated lines. For a fixed exported datum remove the fitted-intercept contribution and model any datum uncertainty separately. With an annual blend use the correspondingly blended prediction row. This calculation addresses uncertainty in the estimated harmonic signal. Predicting an actual observation also requires the variability of the unresolved processes and any dependence on the estimated signal. Neither the Rust fitter nor the browser supplies these confidence intervals.
 
 ### 10.7 Why small residuals can coexist with poor timing
 
-For fixed $t$, a first-order perturbation of a single term $Af\cos\theta$ with $\theta=\omega\tau+E^*-g^*$ gives
+For fixed $t$, a first-order perturbation of a single term $Af\cos\theta$ with $\theta=\omega\tau+E^{\ast}-g^{\ast}$ gives
 
-$$\delta h_j\simeq f\cos\theta\,\delta A+A\cos\theta\,\delta f
--Af\sin\theta\,(\tau\,\delta\omega+\delta E^*-\delta g^*+\omega\,\delta\tau).$$
+$$\delta h_j\simeq f\cos\theta\thinspace{}\delta A+A\cos\theta\thinspace{}\delta f -Af\sin\theta\thinspace{}(\tau\thinspace{}\delta\omega+\delta E^{\ast}-\delta g^{\ast}+\omega\thinspace{}\delta\tau).$$
 
-A phase error has little first-order effect on height near that component's crest, and a large effect near mid-tide. At a simple turn of the complete smooth tide, $h'(t_*)=0$ and $h''(t_*)\ne0$. At a regular threshold crossing, $h(t_c)=c$ and $h'(t_c)\ne0$. Linearising their respective defining equations gives
+A phase error has little first-order effect on height near that component's crest, and a large effect near mid-tide. At a simple turn of the complete smooth tide, $h'(t_{\ast})=0$ and $h''(t_{\ast})\ne0$. At a regular threshold crossing, $h(t_c)=c$ and $h'(t_c)\ne0$. Linearising their respective defining equations gives
 
-$$\delta t_*\simeq-\frac{\delta h'(t_*)}{h''(t_*)},\qquad
-\delta t_c\simeq\frac{\delta c-\delta h(t_c)}{h'(t_c)}.$$
+$$\delta t_{\ast}\simeq-\frac{\delta h'(t_{\ast})}{h''(t_{\ast})},\qquad \delta t_c\simeq\frac{\delta c-\delta h(t_c)}{h'(t_c)}.$$
 
-The distinct denominators identify different vulnerable events. A weakly curved double high is difficult to time. A threshold close to a maximum can change from two crossings to none under a very small level perturbation. At the 03:01:06 UTC falling crossing in Cascais (Section 7.8), the model slope is about $-0.555$ m h$^{-1}$. Raising only the threshold by 0.01 m would advance that crossing by approximately 65 s in a first-order calculation. Applying the same constant shift to both the level and the threshold leaves the crossing unchanged.
+The distinct denominators identify different vulnerable events. A weakly curved double high is difficult to time. A threshold close to a maximum can change from two crossings to none under a very small level perturbation. At the 03:01:06 UTC falling crossing in Cascais (Section 7.8), the model slope is about $-0.555\thinspace{}\mathrm{m}\thinspace{}\mathrm{h}^{-1}$. Raising only the threshold by 0.01 m would advance that crossing by approximately 65 s in a first-order calculation. Applying the same constant shift to both the level and the threshold leaves the crossing unchanged.
 
 For equally spaced samples with spacing $\Delta t$, the nearest grid point to an interior crest is at most $\Delta t/2$ away. If the magnitude of curvature on that interval is bounded by $K$, the crest loss is at most $K\Delta t^2/8$. For an unmodulated Cascais `M2` alone the exact worst loss is $A[1-\cos(\omega\Delta t/2)]$, about 31.47 mm on an hourly grid and 0.88 mm on a ten-minute grid. The full tide has different curvature. This illustrates the reason for locating turns by derivative brackets independently of the output sample interval.
 
@@ -1592,7 +1580,7 @@ Decoding the Portuguese edition after a text and XML round trip or binary migrat
 
 ## Chapter 14. Offline Portuguese tide calculators and Kelvin machine viewer
 
-Use `kelvin/tide_portugal.html` for Portuguese tide predictions, `kelvin/tide_kelvin.html` to view a station prediction alongside the mechanical pen trace, and `kelvin/tide_machine.html` to inspect the FreeCAD assembly. All three open locally in a modern browser with JavaScript enabled and work offline. The two calculators embed the same 81 station records, astronomical tables and time-zone rules.
+Use `tide_portugal.html` for Portuguese tide predictions, `tide_kelvin.html` to view a station prediction alongside the mechanical pen trace, and `tide_machine.html` to inspect the FreeCAD assembly. All three open locally in a modern browser with JavaScript enabled and work offline. The two calculators embed the same 81 station records, astronomical tables and time-zone rules.
 
 ### 14.1 Use and interpretation
 
@@ -1629,15 +1617,15 @@ The reconstruction follows the ten-register predictor preserved at the Science M
 
 #### Inspecting the drive and recorder
 
-Open `kelvin/kelvin_drive.FCStd` in FreeCAD. Under **Operating settings**, the saved **Mode** is **Cascais demonstration**. Select **Handwheel** and edit **Drive Degrees** on the **Data** tab. An input of 160° advances the prediction three hours. At zero, **Frame, clock and tide height** shows the epoch and a height of 2.319610 m above ZH. The same document contains the **Twelve-hour tide cycle** Assembly study. The IFC model (`kelvin/kelvin_drive.ifc`) provides a static view of the machine.
+Open `kelvin_drive.FCStd` in FreeCAD. Under **Operating settings**, the saved **Mode** is **Cascais demonstration**. Select **Handwheel** and edit **Drive Degrees** on the **Data** tab. An input of 160° advances the prediction three hours. At zero, **Frame, clock and tide height** shows the epoch and a height of 2.319610 m above ZH. The same document contains the **Twelve-hour tide cycle** Assembly study. The IFC model (`kelvin_drive.ifc`) provides a static view of the machine.
 
-Open `kelvin/tide_machine.html` to inspect individual components. Drag to orbit, Shift-drag to pan and scroll to zoom. Select a component and choose **Isolate** to see it on its own. Switch between **Solid**, **Mesh** and **Solid + mesh** to inspect its surfaces.
+Open `tide_machine.html` to inspect individual components. Drag to orbit, Shift-drag to pan and scroll to zoom. Select a component and choose **Isolate** to see it on its own. Switch between **Solid**, **Mesh** and **Solid + mesh** to inspect its surfaces.
 
-In `kelvin/tide_kelvin.html`, select **Enlarge machine**, then **Recessed bevel wheels** to inspect the gearing. Follow a crank through one turn and watch the pulley move vertically while the pen records the sum. The machine photograph (`kelvin/kelvin_tide_machine.jpg`) and film (`kelvin/video.mp4`) give two further views. The illustrated study (`kelvin/README.md`) describes the historical instrument and an earlier experiment using a 131-constituent Cascais reference.
+In `tide_kelvin.html`, select **Enlarge machine**, then **Recessed bevel wheels** to inspect the gearing. Follow a crank through one turn and watch the pulley move vertically while the pen records the sum. The machine photograph (`kelvin_tide_machine.jpg`) and film (`video.mp4`) give two further views. The illustrated study (`README.md`) describes the historical instrument and an earlier experiment using a 131-constituent Cascais reference.
 
 #### Comparing the two Cascais predictions
 
-In `kelvin/tide_kelvin.html`, choose **Cascais**, **UTC** and **1 January 2027**. Read the station curve and the machine pen at the same instant. One handwheel revolution represents 6 hours 45 minutes of predicted time. The table gives both heights to six decimal places, in metres above ZH. Selecting another station changes the main curve. The mechanical pen continues to trace Cascais.
+In `tide_kelvin.html`, choose **Cascais**, **UTC** and **1 January 2027**. Read the station curve and the machine pen at the same instant. One handwheel revolution represents 6 hours 45 minutes of predicted time. The table gives both heights to six decimal places, in metres above ZH. Selecting another station changes the main curve. The mechanical pen continues to trace Cascais.
 
 | UTC on 1 January 2027 | Handwheel travel | Cascais station, 145 terms (m ZH) | Ten-crank pen (m ZH) |
 | --- | ---: | ---: | ---: |
@@ -1675,7 +1663,7 @@ The browser catalogue contains **2,015 active pairs**. A total of **343 pairs** 
 
 Coordinates are decimal degrees from the binary edition, positive north and east. $Z_0$ is in metres above the station's ZH. **Active** counts positive amplitudes embedded in the two tide calculators. **Listed** counts those above the threshold. The last column of the second table gives a conservative upper bound in millimetres on the height contribution omitted by using the listed subset with its original coefficients. The bound covers 1700–2200 and is rounded upwards to 0.1 mm.
 
-$$B_{\mathrm{omit}}=1000\max_y\sum_{0<A_j\le0.01\,\mathrm m} A_j |f_{jy}|.$$
+$$B_{\mathrm{omit}}=1000\max_y\sum_{0 < A_j\le0.01\thinspace{}\mathrm m} A_j |f_{jy}|.$$
 
 The bound follows from $|\cos\theta|\le1$ and remains valid under the convex year blend for a reference station. It is not an observational uncertainty estimate. At Cascais the retained terms account for approximately 99.9624% of the sum of squared amplitudes. The conservative bound on the omitted height at Cascais is 142.5 mm. Coherent addition and the effect of small, fast terms on the derivative make a hard cutoff inappropriate for reproducing exact turning times.
 
@@ -2500,9 +2488,9 @@ Report the weighting scheme, sample count, gaps, standard deviation, residual sp
 
 For phase comparison use the wrapped difference
 
-$$\Delta g=\operatorname{atan2}\big(\sin(g_1-g_2),\cos(g_1-g_2)\big).$$
+$$\Delta g=\mathrm{atan2}\big(\sin(g_1-g_2),\cos(g_1-g_2)\big).$$
 
-For a single constituent, an angular lag difference in degrees corresponds to $\Delta t=\Delta g/\sigma$ hours. This is ambiguous by whole periods. A multi-constituent extremum has no single equivalent phase delay. Linearising the water level at a simple turn $t_*$ gives a first-order event-time perturbation $\delta t_*\approx-\delta h'(t_*)/h''(t_*)$. Small curvature explains the sensitivity of the time of a broad high water to minor constituents.
+For a single constituent, an angular lag difference in degrees corresponds to $\Delta t=\Delta g/\sigma$ hours. This is ambiguous by whole periods. A multi-constituent extremum has no single equivalent phase delay. Linearising the water level at a simple turn $t_{\ast}$ gives a first-order event-time perturbation $\delta t_{\ast}\approx-\delta h'(t_{\ast})/h''(t_{\ast})$. Small curvature explains the sensitivity of the time of a broad high water to minor constituents.
 
 **Portuguese time references.** The harmonic meridian is Greenwich for all 22 reference stations. For Angra do Heroísmo the decimal year gives elapsed UTC seconds from 1 January using the actual year length. The resulting times coincide with the University of Hawaii Sea Level Center(2026) hourly record for station 215. All 108,276 corresponding levels agree within 1 mm and 108,244 are identical. The 1984, 1985 and 1986 gauge segments provide an independent test below.
 
@@ -2518,10 +2506,7 @@ A time error can be absorbed almost completely into free phases. For a harmonic 
 
 The Azores comparison in Tide Levels Calculator removes the recorded source alignment, then fits an intercept and ten constituents under each candidate clock. The lines are M2, S2, K1, O1, N2, K2, P1, Q1, M4 and MS4. The civil-time alternative interprets each label in `Atlantic/Azores` and discards repeated or missing local times for which a unique instant cannot be assigned. For each fitted curve $h_\delta$ and each published 2013 turning time $T_k$ converted to UTC from Instituto Hidrográfico(2012), estimate the slope in metres per hour and its root mean square over $N$ turns,
 
-$$
-d_k(\delta)=\frac{3600}{60}\big[h_\delta(T_k+30)-h_\delta(T_k-30)\big],
-\qquad S(\delta)=\sqrt{\frac{1}{N}\sum_{k=1}^N d_k(\delta)^2}.
-$$
+$$d_k(\delta)=\frac{3600}{60}\big[h_\delta(T_k+30)-h_\delta(T_k-30)\big], \qquad S(\delta)=\sqrt{\frac{1}{N}\sum_{k=1}^N d_k(\delta)^2}.$$
 
 Times in the differences are seconds. A constant vertical displacement disappears. A small slope is expected close to either turn, so the sign of the central second difference is also checked against the type of the published event. A small score on a nearly flat curve alone would be weak evidence. The following scores use the same fitting basis and reference events for each clock within a station.
 
@@ -2554,11 +2539,7 @@ The unshifted curve has the smallest RMSE in each segment. The substantial mean 
 
 For normalised weights $p_i=w_i/\sum_k w_k$, expanding the square around the weighted mean error $\bar e$ gives the exact identity
 
-$$
-\mathrm{RMSE}^2=\bar e^2+\mathrm{RMSE}_{\mathrm{centred}}^2,
-\qquad
-\mathrm{RMSE}_{\mathrm{centred}}^2=\sum_i p_i(e_i-\bar e)^2 .
-$$
+$$\mathrm{RMSE}^2=\bar e^2+\mathrm{RMSE}_{\mathrm{centred}}^2, \qquad \mathrm{RMSE}_{\mathrm{centred}}^2=\sum_i p_i(e_i-\bar e)^2 .$$
 
 This is a population second moment with the same weights on both sides. A sample variance divided by $N-1$ would require a correction. For the previously reported 2026 Cascais comparison, the nearest predicted turn must be less than three hours away and of the same kind. Accepted indices must increase strictly. All 1,411 published events have a match, with no extra events inside the comparison year. The median time difference is +1 min, the mean absolute difference 1.61 min and the 95th percentile of the absolute difference 4 min.
 
@@ -2593,7 +2574,7 @@ Terminology follows NOAA(2000b), Hicks(2006), IHO(2005) and Simon(2013), with pr
 - **Astronomical tide** — Deterministic tidal component represented by astronomical arguments and station response coefficients.
 - **Beat period** — Time for two phases to gain one complete relative revolution. It is the inverse of the frequency difference in cycles per unit time.
 - **Barotropic and baroclinic tides** — The first describes the depth-coherent motion associated with the surface tide. The second includes vertical shear and displacement of density surfaces in a stratified ocean.
-- **Complex amplitude** — In the convention $\operatorname{Re}(Ce^{\mathrm i\theta})$, the coefficient $C=Ae^{-\mathrm i g}$ carries both the magnitude $A$ and the lag $g$.
+- **Complex amplitude** — In the convention $\mathrm{Re}(Ce^{\mathrm i\theta})$, the coefficient $C=Ae^{-\mathrm i g}$ carries both the magnitude $A$ and the lag $g$.
 - **Compound tide** — Constituent whose speed is a combination of other speeds, often arising from nonlinear interactions.
 - **Constituent** — Identified periodic component with a defined frequency, astronomical argument and local response.
 - **Cotidal line** — Locus of equal phase for one specified constituent. A corange line joins locations of equal range or constituent magnitude under a stated convention.

@@ -1,0 +1,1049 @@
+<?xml version="1.0" encoding='ISO-8859-1'?>
+
+<!-- Output of restore_tide_db. -->
+<!-- This file was converted from portugal.tcd -->
+<!-- at 2026-12-27 13:34 Hora padrão de GMT -->
+
+<document>
+
+<subordinatestation name="Caminha, Portugal"
+   latitude="41.86500"
+   longitude="-8.86667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Viana do Castelo, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:15"/>
+      <leveladd value="-0.010" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+01:00"/>
+      <leveladd value="0.455" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Ancora, Portugal"
+   latitude="41.81167"
+   longitude="-8.86833"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Viana do Castelo, Portugal">
+<simpleoffsets>
+   <timeadd value="-00:06"/>
+   <levelmultiply value="0.940"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Esposende, Portugal"
+   latitude="41.53833"
+   longitude="-8.79000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Viana do Castelo, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:05"/>
+      <leveladd value="-0.005" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:35"/>
+      <leveladd value="0.365" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Povoa de Varzim, Portugal"
+   latitude="41.37333"
+   longitude="-8.76500"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Viana do Castelo, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:01"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <levelmultiply value="1.010"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Vila do Conde, Portugal"
+   latitude="41.33833"
+   longitude="-8.74667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Viana do Castelo, Portugal">
+<offsets>
+   <max>
+      <levelmultiply value="0.950"/>
+   </max><min>
+      <timeadd value="+00:03"/>
+      <levelmultiply value="0.950"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Barra do Douro, Portugal"
+   latitude="41.14500"
+   longitude="-8.66500"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Leixoes, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:02"/>
+      <leveladd value="-0.080" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:08"/>
+      <leveladd value="0.075" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Capitania do Douro, Portugal"
+   latitude="41.13833"
+   longitude="-8.61667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Leixoes, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:16"/>
+      <leveladd value="-0.015" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:37"/>
+      <leveladd value="0.245" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Crestuma, Porto, Portugal"
+   latitude="41.07000"
+   longitude="-8.49167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Leixoes, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+01:00"/>
+      <leveladd value="0.160" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+01:52"/>
+      <leveladd value="0.380" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="S. Martinho do Porto, Portugal"
+   latitude="39.51000"
+   longitude="-9.13833"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Figueira da Foz, Portugal">
+<simpleoffsets>
+   <timeadd value="+00:08"/>
+   <levelmultiply value="1.030"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Ericeira, Portugal"
+   latitude="38.96333"
+   longitude="-9.42000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Cascais, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:01"/>
+      <levelmultiply value="1.050"/>
+   </max><min>
+      <levelmultiply value="1.050"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Paco de Arcos, Lisboa, Portugal"
+   latitude="38.69000"
+   longitude="-9.29167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:27"/>
+      <leveladd value="-0.285" units="meters"/>
+      <levelmultiply value="0.880"/>
+   </max><min>
+      <timeadd value="-00:16"/>
+      <leveladd value="0.025" units="meters"/>
+      <levelmultiply value="0.850"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Pedroucos, Lisboa, Portugal"
+   latitude="38.69167"
+   longitude="-9.22333"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:19"/>
+      <leveladd value="-0.195" units="meters"/>
+      <levelmultiply value="0.930"/>
+   </max><min>
+      <timeadd value="-00:18"/>
+      <levelmultiply value="0.910"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Trafaria, Lisboa, Portugal"
+   latitude="38.67333"
+   longitude="-9.23000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:15"/>
+      <leveladd value="-0.225" units="meters"/>
+      <levelmultiply value="0.920"/>
+   </max><min>
+      <timeadd value="-00:11"/>
+      <levelmultiply value="0.880"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Cacilhas, Lisboa, Portugal"
+   latitude="38.68667"
+   longitude="-9.14667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:11"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="-00:15"/>
+      <levelmultiply value="0.970"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Alfeite, Lisboa, Portugal"
+   latitude="38.66667"
+   longitude="-9.14667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:03"/>
+      <leveladd value="0.025" units="meters"/>
+      <levelmultiply value="0.990"/>
+   </max><min>
+      <timeadd value="-00:16"/>
+      <levelmultiply value="1.010"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Montijo, Lisboa, Portugal"
+   latitude="38.68833"
+   longitude="-9.04667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:01"/>
+      <leveladd value="0.085" units="meters"/>
+      <levelmultiply value="1.060"/>
+   </max><min>
+      <timeadd value="-00:15"/>
+      <leveladd value="-0.035" units="meters"/>
+      <levelmultiply value="1.020"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Seixal, Lisboa, Portugal"
+   latitude="38.66500"
+   longitude="-9.07667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:02"/>
+      <leveladd value="0.035" units="meters"/>
+      <levelmultiply value="1.020"/>
+   </max><min>
+      <timeadd value="-00:13"/>
+      <leveladd value="0.030" units="meters"/>
+      <levelmultiply value="0.980"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Parque Nacoes, Lisboa, Portugal"
+   latitude="38.75500"
+   longitude="-9.09000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <leveladd value="0.115" units="meters"/>
+      <levelmultiply value="1.080"/>
+   </max><min>
+      <timeadd value="-00:12"/>
+      <leveladd value="-0.055" units="meters"/>
+      <levelmultiply value="1.050"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Alcochete, Lisboa, Portugal"
+   latitude="38.75500"
+   longitude="-8.96500"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:03"/>
+      <leveladd value="0.210" units="meters"/>
+      <levelmultiply value="1.130"/>
+   </max><min>
+      <timeadd value="-00:01"/>
+      <leveladd value="-0.085" units="meters"/>
+      <levelmultiply value="1.100"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Ponta da Erva, Lisboa, Portugal"
+   latitude="38.83167"
+   longitude="-8.96500"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:10"/>
+      <leveladd value="0.295" units="meters"/>
+      <levelmultiply value="1.150"/>
+   </max><min>
+      <timeadd value="+00:06"/>
+      <leveladd value="-0.065" units="meters"/>
+      <levelmultiply value="1.140"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Povoa St Iria, Lisboa, Portugal"
+   latitude="38.85500"
+   longitude="-9.06000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:13"/>
+      <leveladd value="0.190" units="meters"/>
+      <levelmultiply value="1.070"/>
+   </max><min>
+      <timeadd value="+00:07"/>
+      <levelmultiply value="1.150"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Vila Franca Xira, Lisboa, Portugal"
+   latitude="38.95000"
+   longitude="-8.98833"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:32"/>
+      <leveladd value="0.300" units="meters"/>
+      <levelmultiply value="1.020"/>
+   </max><min>
+      <timeadd value="+00:56"/>
+      <leveladd value="0.165" units="meters"/>
+      <levelmultiply value="1.140"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Carregado, Lisboa, Portugal"
+   latitude="39.00667"
+   longitude="-8.94000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lisboa, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+01:12"/>
+      <leveladd value="0.140" units="meters"/>
+      <levelmultiply value="0.840"/>
+   </max><min>
+      <timeadd value="+01:47"/>
+      <leveladd value="0.315" units="meters"/>
+      <levelmultiply value="1.080"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Baliza 4, Setubal, Portugal"
+   latitude="38.46167"
+   longitude="-8.96000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:15"/>
+      <leveladd value="-0.065" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </max><min>
+      <timeadd value="-00:07"/>
+      <leveladd value="0.075" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Outao, Setubal, Portugal"
+   latitude="38.49167"
+   longitude="-8.93167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:03"/>
+      <leveladd value="-0.055" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </max><min>
+      <leveladd value="0.030" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Cais Comercial, Setubal, Portugal"
+   latitude="38.51833"
+   longitude="-8.88833"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:07"/>
+      <leveladd value="-0.065" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </max><min>
+      <timeadd value="+00:04"/>
+      <leveladd value="-0.050" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Desmagnetiz, Setubal, Portugal"
+   latitude="38.45667"
+   longitude="-8.85000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:11"/>
+      <leveladd value="0.025" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </max><min>
+      <timeadd value="+00:06"/>
+      <leveladd value="-0.075" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Setenave, Setubal, Portugal"
+   latitude="38.46833"
+   longitude="-8.79000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:16"/>
+      <leveladd value="0.080" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </max><min>
+      <timeadd value="+00:07"/>
+      <leveladd value="-0.095" units="meters"/>
+      <levelmultiply value="1.110"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Pinheiro, Setubal, Portugal"
+   latitude="38.43667"
+   longitude="-8.71333"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Setubal, Portugal">
+<simpleoffsets>
+   <timeadd value="+00:35"/>
+   <levelmultiply value="1.110"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Belixe, Algarve, Portugal"
+   latitude="37.02500"
+   longitude="-8.96667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lagos, Portugal">
+<simpleoffsets>
+   <timeadd value="+00:09"/>
+   <levelmultiply value="1.220"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Baleeira, Algarve, Portugal"
+   latitude="37.00000"
+   longitude="-8.93167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lagos, Portugal">
+<offsets>
+   <max>
+      <levelmultiply value="1.020"/>
+   </max><min>
+      <levelmultiply value="1.030"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Portimao (interior), Portugal"
+   latitude="37.13333"
+   longitude="-8.53667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lagos, Portugal">
+<simpleoffsets>
+   <timeadd value="+00:23"/>
+   <levelmultiply value="1.050"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Portimao (exterior), Portugal"
+   latitude="37.12167"
+   longitude="-8.52667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Lagos, Portugal">
+<simpleoffsets>
+   <levelmultiply value="1.000"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Ancao, Algarve, Portugal"
+   latitude="36.97833"
+   longitude="-7.94667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:06"/>
+      <leveladd value="-0.055" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:05"/>
+      <leveladd value="0.010" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Cais comercial, Faro, Portugal"
+   latitude="37.00167"
+   longitude="-7.92000"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:22"/>
+      <leveladd value="0.020" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:05"/>
+      <leveladd value="-0.050" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Cais da Lota, Olhao, Portugal"
+   latitude="37.02167"
+   longitude="-7.83667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="+00:01"/>
+      <leveladd value="-0.040" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:11"/>
+      <leveladd value="-0.075" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Armona, Algarve, Portugal"
+   latitude="37.00667"
+   longitude="-7.80167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:20"/>
+      <leveladd value="-0.015" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="-00:06"/>
+      <leveladd value="0.025" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Tavira, Algarve, Portugal"
+   latitude="37.11333"
+   longitude="-7.61667"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:10"/>
+      <leveladd value="-0.010" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="-00:08"/>
+      <leveladd value="0.025" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Cacela, Algarve, Portugal"
+   latitude="37.14333"
+   longitude="-7.57167"
+   timezone=":Europe/Lisbon"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Faro-Olhao, Portugal">
+<offsets>
+   <max>
+      <timeadd value="-00:37"/>
+      <leveladd value="-0.005" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </max><min>
+      <timeadd value="+00:25"/>
+      <leveladd value="0.120" units="meters"/>
+      <levelmultiply value="1.000"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Porto Moniz, Madeira, Portugal"
+   latitude="32.86500"
+   longitude="-17.16500"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<simpleoffsets>
+   <timeadd value="+00:13"/>
+   <levelmultiply value="1.090"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Porto Cruz, Madeira, Portugal"
+   latitude="32.77333"
+   longitude="-16.82500"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<simpleoffsets>
+   <timeadd value="+00:16"/>
+   <levelmultiply value="1.110"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Machico, Madeira, Portugal"
+   latitude="32.71667"
+   longitude="-16.75833"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<simpleoffsets>
+   <levelmultiply value="0.980"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Porto Santo, Madeira, Portugal"
+   latitude="33.05500"
+   longitude="-16.31000"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<offsets>
+   <max>
+      <timeadd value="+00:04"/>
+      <levelmultiply value="1.060"/>
+   </max><min>
+      <timeadd value="+00:08"/>
+      <levelmultiply value="1.060"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Desertas, Madeira, Portugal"
+   latitude="32.51000"
+   longitude="-16.51000"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<simpleoffsets>
+   <levelmultiply value="1.000"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Selvagem, Madeira, Portugal"
+   latitude="30.13833"
+   longitude="-15.86833"
+   timezone=":Atlantic/Madeira"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Funchal, Madeira">
+<simpleoffsets>
+   <timeadd value="+00:01"/>
+   <levelmultiply value="1.080"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Praia Vitoria, Terceira, Acores"
+   latitude="38.73167"
+   longitude="-27.05833"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Angra do Heroismo, Terceira, Azores">
+<simpleoffsets>
+   <timeadd value="+00:11"/>
+   <levelmultiply value="1.100"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Santa Cruz, Graciosa, Acores"
+   latitude="39.08333"
+   longitude="-27.99833"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Angra do Heroismo, Terceira, Azores">
+<simpleoffsets>
+   <timeadd value="+00:11"/>
+   <levelmultiply value="1.080"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Topo, S. Jorge, Acores"
+   latitude="38.54167"
+   longitude="-27.76000"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="+00:05"/>
+   <levelmultiply value="1.070"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Norte Grande, S. Jorge, Acores"
+   latitude="38.67833"
+   longitude="-28.05833"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="+00:25"/>
+   <levelmultiply value="1.110"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Velas, S. Jorge, Acores"
+   latitude="38.68000"
+   longitude="-28.20500"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="+00:07"/>
+   <levelmultiply value="1.080"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Madalena, Pico, Acores"
+   latitude="38.53500"
+   longitude="-28.53000"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<offsets>
+   <max>
+      <timeadd value="-00:01"/>
+      <levelmultiply value="1.040"/>
+   </max><min>
+      <timeadd value="+00:02"/>
+      <levelmultiply value="1.050"/>
+   </min>
+</offsets>
+</subordinatestation>
+
+<subordinatestation name="Calheta, S. Jorge, Acores"
+   latitude="38.60000"
+   longitude="-28.01167"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="+00:06"/>
+   <levelmultiply value="1.070"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="St. Antonio, Pico, Acores"
+   latitude="38.53667"
+   longitude="-28.33667"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <levelmultiply value="1.130"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Lajes, Pico, Acores"
+   latitude="38.39833"
+   longitude="-28.25667"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <levelmultiply value="1.030"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Porto do Cais, Pico, Acores"
+   latitude="38.52833"
+   longitude="-28.32000"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="+00:28"/>
+   <levelmultiply value="1.050"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Castelo Branco, Faial, Acores"
+   latitude="38.52833"
+   longitude="-28.75167"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="-00:18"/>
+   <levelmultiply value="0.950"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Salao, Faial, Acores"
+   latitude="38.62833"
+   longitude="-28.66167"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Horta, Faial, Azores">
+<simpleoffsets>
+   <timeadd value="-00:06"/>
+   <levelmultiply value="1.020"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Lajes, Flores, Acores"
+   latitude="39.37667"
+   longitude="-31.16500"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Santa Cruz, Flores, Azores">
+<simpleoffsets>
+   <levelmultiply value="1.000"/>
+</simpleoffsets>
+</subordinatestation>
+
+<subordinatestation name="Corvo, Acores"
+   latitude="39.66833"
+   longitude="-31.10833"
+   timezone=":Atlantic/Azores"
+   country="Portugal"
+   source="Tabela de Mares 2013: Vol. I - Portugal (IH, 2012)"
+   restriction="Non-commercial use only"
+   reference="Santa Cruz, Flores, Azores">
+<simpleoffsets>
+   <timeadd value="+00:03"/>
+   <levelmultiply value="1.000"/>
+</simpleoffsets>
+</subordinatestation>
+
+</document>

@@ -1,0 +1,6 @@
+kelvin/kelvin_drive.ifc filter=lfs diff=lfs merge=lfs -text
+kelvin/video.mp4 filter=lfs diff=lfs merge=lfs -text
+tables/tables_portugal_2027-30.pdf filter=lfs diff=lfs merge=lfs -text
+cascais/harmgen_levels-detrended.csv filter=lfs diff=lfs merge=lfs -text
+cascais/harmgen_levels.txt filter=lfs diff=lfs merge=lfs -text
+cascais/waterlevels/cascais.detrended.txt filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,1 @@
+.\table.exe --startyear 2027 --endyear 2030 --database portugal.tcd --infer --include-offsets --output tables_portugal_2027-30.pdf

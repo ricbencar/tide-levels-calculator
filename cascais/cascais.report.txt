@@ -1,0 +1,36 @@
+CASCAIS — HARMONIC ANALYSIS
+
+Input: harmgen_levels.txt
+Period: 1959-01-01 00:00:00 to 2026-12-26 23:48:00 UTC
+Native input observations: 3,671,082
+Original mean: 2.264890576189 m ZH
+Original range: 0.192703 to 4.259151 m ZH
+Removed trend: +2.268860757 mm/year (365.2425 days/year)
+Fitted trend change across the record: +0.154254588 m
+Detrended mean: 2.300000000000 m ZH
+Detrended range: 0.266982 to 4.334435 m ZH
+Residual linear trend: +1.26376845992e-16 mm/year
+Unconstrained Harmgen fitted intercept: 2.301349053179 m ZH
+Fixed exported mean level: 2.3000 m ZH
+Constituent definitions: congen_9yrs.txt
+Active constituents attempted: 145
+Constituents retained by Harmgen: 145
+Legacy constituent slots: 175
+Empty slots: 30
+Minimum amplitude option: 0.00000000 m
+Harmgen also applies its internal minimum amplitude of 0.00005 m.
+No --force flag: Harmgen's Rayleigh-resolution check is retained.
+Legacy datum label: ZH; numerical datum is ZH.
+Coordinates (WGS84): 38.69319444 N, 9.41530555 W
+All accepted observations have equal weight; native timestamps and gaps are preserved.
+The original pressure-corrected input is unchanged; no additional pressure correction or ZH conversion is applied.
+Detrending uses actual elapsed seconds; no resampling, interpolation or moving-average filter is applied.
+The mean-level override is applied to output, not imposed on the least-squares fit.
+
+Generated files:
+cascais.output
+results_sql\cascais.uhslc.sql
+harmgen_levels-detrended.csv
+waterlevels\cascais.detrended.txt
+results_sql\cascais.harmgen.log
+cascais.report.txt
